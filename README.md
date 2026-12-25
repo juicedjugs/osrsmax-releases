@@ -34,6 +34,8 @@ Open **Settings → Setup** to check your plugins. Install and enable them in Ru
 
 In **Bosses**, drag to move, swap or remove items. Editing a Wiki guide or RuneLite preset creates a local copy. Use **New** or the pencil to name a setup, assign a boss, edit quantities, choose a spellbook and add notes. Review the suggested runes and quantities, then click **Save setup**.
 
+Setups automatically use your matching Max capes, including locked versions. A named god cape keeps its allegiance. For a generic imbued god cape, OSRS Max checks equipped gear first, then inventory, then bank. **Copy for RuneLite** uses the same capes you see on the board.
+
 To use the setup in RuneLite, click **Copy for RuneLite**. In **Inventory Setups**, click the green down arrow highlighted in the example, choose **Import setup**, paste and press **OK**. The clipboard contains the selected setup including notes and bank layout. OSRS Max leaves RuneLite files untouched.
 
 Your bank, trades, presets and wishlist stay on your computer. The tracker requests market data, item and boss icons, item names and public Hiscores from OSRS Wiki, RuneLite and Jagex.

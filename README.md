@@ -38,7 +38,9 @@ Open **Settings → Setup** to check your plugins. Install and enable them in Ru
 | **Inventory Setups** · Optional                                      | Pick a shared preset under **Bosses** or create your own. OSRS Max remembers each character’s choice for each boss.                                  |
 | **[RuneProfile](https://www.runeprofile.com/info/guide)** · Optional | Open the in-game Collection Log and click RuneProfile at the top left to publish your log. Allow a minute, then open **Collection Log** in OSRS Max. |
 
-In **Bosses**, drag to move, swap or remove items. Editing a Wiki guide or RuneLite preset creates a local copy. Use **New** or the pencil to name a setup, assign a boss, edit quantities, choose a spellbook and add notes. Review the suggested runes and quantities, then click **Save setup**.
+In **Bosses**, drag to move, swap or remove items. The original slot dims while you drag and the destination lights up. Press **Escape** to cancel.
+
+Editing a Wiki guide or RuneLite preset creates a local copy. Use **New** or the pencil to name a setup, assign a boss, edit quantities, choose a spellbook and add notes. Review the suggested runes and quantities, then click **Save setup**.
 
 Setups automatically use your matching Max capes, including locked versions. A named god cape keeps its allegiance. For a generic imbued god cape, OSRS Max checks equipped gear first, then inventory, then bank. **Copy for RuneLite** uses the same capes you see on the board.
 

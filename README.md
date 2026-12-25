@@ -1,6 +1,6 @@
 # OSRS Max
 
-A local Old School RuneScape gear and boss tracker by **juicyjugz**. Track your progress across RuneLite characters, compare gear prices and plan your next upgrade.
+A local Old School RuneScape tracker by **juicyjugz**. Track gear, bosses and skill progress across RuneLite characters, compare prices and plan your next upgrade.
 
 **[Download the latest release](https://github.com/juicedjugs/osrsmax-releases/releases/latest)** · [Version history](https://github.com/juicedjugs/osrsmax-releases/releases)
 
@@ -13,9 +13,15 @@ Click the **OSRS Max** title or cape in the upper left to return to **Gear track
 
 OSRS Max uses its own update signing key. The Mac app is ad hoc signed without Apple notarization. The Windows installer has no Authenticode certificate. Your operating system may warn or block installation. Download only from this repository.
 
+## Skills and XP
+
+Open **Skills** (⌘5 or Ctrl+5) to see all 24 skills in RuneLite order. Select an icon, bar or table row to see your rank, XP to the next level and XP history. Turn off **Virtual levels** to show the in-game levels up to 99.
+
+Gains compare the earliest and latest available Hiscores readings in the selected period. History starts with the first reading saved on this computer and stays separate for each character. Use **Refresh all** to check for new scores. No extra plugin or account is needed.
+
 ## RuneLite setup
 
-Ironman helmets appear beside names in the character picker and Bosses. Log in with Dude Where’s My Stuff enabled so RuneLite can save the account type. Regular accounts and characters with no saved type keep the person icon in the app bar.
+Ironman helmets appear beside names in the character picker, Bosses and Skills. Log in with Dude Where’s My Stuff enabled so RuneLite can save the account type. Regular accounts and characters with no saved type keep the person icon in the app bar.
 
 Open **Settings → Setup** to check your plugins. Install and enable them in RuneLite’s Plugin Hub. OSRS Max reads local files after RuneLite saves them, which can take a few minutes.
 

@@ -13,6 +13,14 @@ Click the **OSRS Max** title or cape in the upper left to return to **Gear track
 
 OSRS Max uses its own update signing key. The Mac app is ad hoc signed without Apple notarization. The Windows installer has no Authenticode certificate. Your operating system may warn or block installation. Download only from this repository.
 
+## Planner
+
+Open **Planner** (⌘6 or Ctrl+6), type a task and press Enter. Click the icon to search items, skills, bosses and drops. You can also enter an item ID or an OSRS Wiki filename such as `Coins_10000.png`.
+
+Use **Details** for notes, a due date or a goal. Skill levels and boss KC use Hiscores, cash includes coins and platinum tokens, and drops use your public RuneProfile Collection Log. Use a custom count or a plain note for anything else. Check off tasks yourself when you’re ready.
+
+Drag to reorder tasks in **List**, or use **Board** to move them between Short term, Long term and Done. You can also focus a grip and use the arrow keys. Each character’s planner stays on this device.
+
 ## Drop rates and prices
 
 Hover over a Collection Log item or pet to see its drop rates or unlock conditions. If the tooltip says **Click for all rates**, click the item to compare methods. In Gear tracker, open an item to see where it or its components drop. These lookups work offline and do not require the Luck plugin.

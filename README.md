@@ -24,6 +24,8 @@ Open **Settings → Setup** to check your plugins. Install and enable them in Ru
 
 Your bank, trades, presets and wishlist stay on your computer. The tracker requests market data, item and boss icons, item names and public Hiscores from OSRS Wiki, RuneLite and Jagex.
 
+OSRS Max saves icons on this computer and shares them across characters. After 30 days it checks for changes in the background the next time you view an icon. **Refresh all** checks prices and character data without downloading saved icons again.
+
 **Collection Log** looks up your selected character’s public RuneProfile by display name when you open the tab. It checks once a minute while visible and keeps a dated copy on your computer for offline use. Use **Refresh all** to check a log you’ve opened. Search by page or item and filter by **Obtained** or **Missing** to see recorded drops independently of your current gear.
 
 **Luck %** uses [Collection Log Luck](https://github.com/peanubnutter/collection-log-luck) rates, RuneProfile quantities and public Hiscores to estimate the chance of receiving that many drops or fewer. The plugin is optional. OSRS Max uses its saved settings or defaults, and leaves out percentages when required counts or drop rules are missing. Use **Find** to search or filter your log.

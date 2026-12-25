@@ -23,8 +23,12 @@ Open **Settings → Setup** to check your plugins. Install and enable them in Ru
 | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Dude, Where’s My Stuff** · Required for gear tracking              | Open the bank on each character to sync your bank, equipment and inventory.                                                                          |
 | **Flipping Utilities** · Optional                                    | Complete a GE trade, then open **GE history** to search recorded buys and sales for the selected character.                                          |
-| **Inventory Setups** · Optional                                      | Save your gear and inventory in RuneLite. Choose a shared preset under **Bosses**. Your choice is remembered per character and boss.                 |
+| **Inventory Setups** · Optional                                      | Pick a shared preset under **Bosses** or create your own. OSRS Max remembers each character’s choice for each boss.                                  |
 | **[RuneProfile](https://www.runeprofile.com/info/guide)** · Optional | Open the in-game Collection Log and click RuneProfile at the top left to publish your log. Allow a minute, then open **Collection Log** in OSRS Max. |
+
+In **Bosses**, drag to move, swap or remove items. Editing a Wiki guide or RuneLite preset creates a local copy. Use **New** or the pencil to name a setup, assign a boss, edit quantities, choose a spellbook and add notes. Review the suggested runes and quantities, then click **Save setup**.
+
+To use the setup in RuneLite, click **Copy for RuneLite**. In **Inventory Setups**, click the green down arrow highlighted in the example, choose **Import setup**, paste and press **OK**. The clipboard contains the selected setup including notes and bank layout. OSRS Max leaves RuneLite files untouched.
 
 Your bank, trades, presets and wishlist stay on your computer. The tracker requests market data, item and boss icons, item names and public Hiscores from OSRS Wiki, RuneLite and Jagex.
 

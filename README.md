@@ -11,7 +11,17 @@ A local Old School RuneScape gear and boss tracker by **juicyjugz**. Track your 
 
 OSRS Max uses its own update signing key. The Mac app is ad hoc signed without Apple notarization. The Windows installer has no Authenticode certificate. Your operating system may warn or block installation. Download only from this repository.
 
-Enable **Dude, Where’s My Stuff** in RuneLite and open your bank. After RuneLite saves, OSRS Max reads your bank, equipment and inventory. Use the character picker to switch profiles. Your bank and wishlist stay on your computer. The tracker requests market data, icons, item names and public Hiscores from OSRS Wiki, RuneLite and Jagex.
+## RuneLite setup
+
+Open **Settings → Setup** to check your plugins. Install and enable them in RuneLite’s Plugin Hub. OSRS Max reads local files after RuneLite saves them, which can take a few minutes.
+
+| Plugin                                                  | What to do                                                                                                                           |
+| ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| **Dude, Where’s My Stuff** · Required for gear tracking | Open the bank on each character to sync your bank, equipment and inventory.                                                          |
+| **Flipping Utilities** · Optional                       | Complete a GE trade, then open **GE history** to search recorded buys and sales for the selected character.                          |
+| **Inventory Setups** · Optional                         | Save your gear and inventory in RuneLite. Choose a shared preset under **Bosses**. Your choice is remembered per character and boss. |
+
+Your bank, trades, presets and wishlist stay on your computer. The tracker requests market data, item and boss icons, item names and public Hiscores from OSRS Wiki, RuneLite and Jagex.
 
 ## Updates
 

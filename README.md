@@ -13,6 +13,12 @@ Click the **OSRS Max** title or cape in the upper left to return to **Gear track
 
 OSRS Max uses its own update signing key. The Mac app is ad hoc signed without Apple notarization. The Windows installer has no Authenticode certificate. Your operating system may warn or block installation. Download only from this repository.
 
+## Drop rates and prices
+
+Hover over a Collection Log item or pet to see its drop rates or unlock conditions. If the tooltip says **Click for all rates**, click the item to compare methods. In Gear tracker, open an item to see where it or its components drop. These lookups work offline and do not require the Luck plugin.
+
+Price arrows compare the same items across two market refreshes. Green means your gear went up in value or the gear you want got cheaper. Red means the reverse.
+
 ## Skills and XP
 
 Open **Skills** (⌘5 or Ctrl+5) to see all 24 skills in RuneLite order. Select an icon, bar or table row to see your rank, XP to the next level and XP history. Turn off **Virtual levels** to show the in-game levels up to 99.
@@ -56,4 +62,4 @@ Open **Settings → Updates** to see your installed version, release notes and d
 
 Only the ZIP and setup EXE are needed for first installation. The app uses the other release files for updates. GitHub’s automatically generated source archives contain this README.
 
-RuneScape assets belong to Jagex. Gear and encounter guides are adapted from [OSRS Wiki contributors](https://oldschool.runescape.wiki/) under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+RuneScape assets belong to Jagex. Gear, encounter guides and drop data are adapted from [OSRS Wiki contributors](https://oldschool.runescape.wiki/) under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). The drop reference also uses [Collection Log Helper](https://github.com/cha-ndler/collection-log-helper) and [Collection Log Luck](https://github.com/peanubnutter/collection-log-luck). Credits and licenses are in Settings → Setup.

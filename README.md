@@ -15,13 +15,18 @@ OSRS Max uses its own update signing key. The Mac app is ad hoc signed without A
 
 Open **Settings → Setup** to check your plugins. Install and enable them in RuneLite’s Plugin Hub. OSRS Max reads local files after RuneLite saves them, which can take a few minutes.
 
-| Plugin                                                  | What to do                                                                                                                           |
-| ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| **Dude, Where’s My Stuff** · Required for gear tracking | Open the bank on each character to sync your bank, equipment and inventory.                                                          |
-| **Flipping Utilities** · Optional                       | Complete a GE trade, then open **GE history** to search recorded buys and sales for the selected character.                          |
-| **Inventory Setups** · Optional                         | Save your gear and inventory in RuneLite. Choose a shared preset under **Bosses**. Your choice is remembered per character and boss. |
+| Plugin                                                               | What to do                                                                                                                                           |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Dude, Where’s My Stuff** · Required for gear tracking              | Open the bank on each character to sync your bank, equipment and inventory.                                                                          |
+| **Flipping Utilities** · Optional                                    | Complete a GE trade, then open **GE history** to search recorded buys and sales for the selected character.                                          |
+| **Inventory Setups** · Optional                                      | Save your gear and inventory in RuneLite. Choose a shared preset under **Bosses**. Your choice is remembered per character and boss.                 |
+| **[RuneProfile](https://www.runeprofile.com/info/guide)** · Optional | Open the in-game Collection Log and click RuneProfile at the top left to publish your log. Allow a minute, then open **Collection Log** in OSRS Max. |
 
 Your bank, trades, presets and wishlist stay on your computer. The tracker requests market data, item and boss icons, item names and public Hiscores from OSRS Wiki, RuneLite and Jagex.
+
+**Collection Log** looks up your selected character’s public RuneProfile by display name when you open the tab. It checks once a minute while visible and keeps a dated copy on your computer for offline use. Use **Refresh all** to check a log you’ve opened. Search by page or item and filter by **Obtained** or **Missing** to see recorded drops independently of your current gear.
+
+**Luck %** uses [Collection Log Luck](https://github.com/peanubnutter/collection-log-luck) rates, RuneProfile quantities and public Hiscores to estimate the chance of receiving that many drops or fewer. The plugin is optional. OSRS Max uses its saved settings or defaults, and leaves out percentages when required counts or drop rules are missing. Use **Find** to search or filter your log.
 
 ## Updates
 

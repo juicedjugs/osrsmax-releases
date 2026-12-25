@@ -17,7 +17,9 @@ OSRS Max uses its own update signing key. The Mac app is ad hoc signed without A
 
 Hover over a Collection Log item or pet to see its drop rates or unlock conditions. If the tooltip says **Click for all rates**, click the item to compare methods. In Gear tracker, open an item to see where it or its components drop. These lookups work offline and do not require the Luck plugin.
 
-Price arrows compare the same items across two market refreshes. Green means your gear went up in value or the gear you want got cheaper. Red means the reverse.
+Hover over a price arrow to see what moved. Each row shows the old and new price per item and the change for the whole stack. Choose **Up** or **Down** to filter the list. Green means your gear gained value or the gear you want got cheaper.
+
+**Synced value** estimates what it would cost to replace your bank, inventory and equipped gear. It uses the latest GE buy price when available and includes material costs for supported upgrades. RuneLite can use different prices and item mappings, so its bank total may differ.
 
 ## Skills and XP
 

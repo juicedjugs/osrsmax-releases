@@ -13,6 +13,8 @@ OSRS Max uses its own update signing key. The Mac app is ad hoc signed without A
 
 ## RuneLite setup
 
+Ironman helmets appear beside names in the character picker and Bosses. Log in with Dude Where’s My Stuff enabled so RuneLite can save the account type. Regular accounts and characters with no saved type keep the person icon in the app bar.
+
 Open **Settings → Setup** to check your plugins. Install and enable them in RuneLite’s Plugin Hub. OSRS Max reads local files after RuneLite saves them, which can take a few minutes.
 
 | Plugin                                                               | What to do                                                                                                                                           |
@@ -31,6 +33,8 @@ OSRS Max saves icons on this computer and shares them across characters. After 3
 **Luck %** uses [Collection Log Luck](https://github.com/peanubnutter/collection-log-luck) rates, RuneProfile quantities and public Hiscores to estimate the chance of receiving that many drops or fewer. The plugin is optional. OSRS Max uses its saved settings or defaults, and leaves out percentages when required counts or drop rules are missing. Use **Find** to search or filter your log.
 
 ## Updates
+
+Mac updates installed by 2.2.2 and later preserve the pinned Dock shortcut. If an older updater left a duplicate, remove the inactive shortcut and choose **Options → Keep in Dock** on the running copy once.
 
 Open **Settings → Updates** to see your installed version, release notes and download progress. Automatic updates check GitHub after launch and every six hours. The app verifies downloaded updates before installing them on quit. Use **Restart & update** to apply one sooner. On Mac, closing the window hides it. Press ⌘Q to quit.
 

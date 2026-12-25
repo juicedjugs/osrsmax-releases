@@ -6,6 +6,8 @@ A local Old School RuneScape gear and boss tracker by **juicyjugz**. Track your 
 
 ## Getting started
 
+Click the **OSRS Max** title or cape in the upper left to return to **Gear tracker** from any tab.
+
 - **Mac** — Download the universal ZIP for macOS 13 or later. Unzip and move OSRS Max Beta to your Applications folder. Both Apple silicon and Intel Macs are supported.
 - **Windows x64** — Download the setup EXE and install it for your user account. Start OSRS Max Beta from the Start menu. If you have an older portable build, quit that copy first.
 

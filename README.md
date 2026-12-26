@@ -15,11 +15,15 @@ OSRS Max uses its own update signing key. The Mac app is ad hoc signed without A
 
 ## Planner
 
-Open **Planner** (⌘6 or Ctrl+6), type a task and press Enter. Click the icon to search items, skills, bosses and drops. You can also enter an item ID or an OSRS Wiki filename such as `Coins_10000.png`.
+Open **Planner** (⌘6 or Ctrl+6), type a task and press Enter. Choose a game icon by name, item ID or Wiki PNG filename. **Details** adds notes, a due date, tags and optional progress tracking.
 
-Use **Details** for notes, a due date or a goal. Skill levels and boss KC use Hiscores, cash includes coins and platinum tokens, and drops use your public RuneProfile Collection Log. Use a custom count or a plain note for anything else. Check off tasks yourself when you’re ready.
+- Skill levels, boss KC, Guardians of the Rift and Colosseum Glory use Hiscores. Cash includes coins and platinum tokens. Public RuneProfile data supplies quests, miniquests, combat achievements, achievement diaries, drops and log pages. Quest points count finished quests only. Unreported values stay unknown. Use a custom count for other goals.
+- Click **Add tag** to reuse a tag or create one. Linked goals get an editable category. Click a tag on a task or choose **Tags** to filter. Tasks must match every selected tag.
+- Drag to reorder tasks in **List** or move them between Short term, Long term and Done in **Board**. You can also focus a grip and use the arrow keys. Check off tasks yourself when you’re ready.
+- In **Tree**, select a goal and choose **Subgoal** to add a task or **Links** to connect or unlink an existing one. Drag nodes by the title, pan on the grid and use **Focus** to isolate a branch. **Arrange** resets custom positions. The three views share your character’s local tasks.
+- Try adding **Barrows gloves** under a Theatre of Blood goal. Select the gloves and open **Requirements** to add Recipe for Disaster. Choose **Direct** for one layer or **Full tree** for the chain. Review the counts and optionally skip met goals. **Undo** reverses the import.
 
-Drag to reorder tasks in **List**, or use **Board** to move them between Short term, Long term and Done. You can also focus a grip and use the arrow keys. Each character’s planner stays on this device.
+Quest and skill requirements are adapted from the [OSRS Wiki](https://oldschool.runescape.wiki/w/Quests) under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) and bundled for offline use. Some steps require manual checks. Consult the linked guide for items, boosts, alternative routes and partial quest progress.
 
 ## Drop rates and prices
 
@@ -62,7 +66,7 @@ OSRS Max saves icons on this computer and shares them across characters. After 3
 
 Open an item to see your latest GE purchase and sale from Flipping Utilities. If there’s no purchase, OSRS Max shows a recorded Collection Log drop when available. Material history stays with each ingredient. Use the star beside the item name to manage your wishlist.
 
-OSRS Max looks up your selected character’s public RuneProfile by display name when you open **Collection Log** or view an item without a recorded GE purchase. These views share a cached copy for offline use. The log checks once a minute while its tab is visible. Use **Refresh all** to check a log you’ve accessed. Search by page or item and filter by **Obtained** or **Missing** to see recorded drops independently of your current gear.
+OSRS Max looks up your selected character’s public RuneProfile by display name when you open **Collection Log**, use a linked RuneProfile goal in **Planner** or view an item without a recorded GE purchase. These views share a cached copy for offline use. The log checks once a minute while its tab is visible. Use **Refresh all** to check a log you’ve accessed. Search by page or item and filter by **Obtained** or **Missing** to see recorded drops independently of your current gear.
 
 **Luck %** uses [Collection Log Luck](https://github.com/peanubnutter/collection-log-luck) rates, RuneProfile quantities and public Hiscores to estimate the chance of receiving that many drops or fewer. The plugin is optional. OSRS Max uses its saved settings or defaults, and leaves out percentages when required counts or drop rules are missing. Use **Find** to search or filter your log.
 

@@ -91,8 +91,10 @@ OSRS Max looks up your selected character’s public RuneProfile by display name
 
 Mac updates installed by 2.2.2 and later preserve the pinned Dock shortcut. If an older updater left a duplicate, remove the inactive shortcut and choose **Options → Keep in Dock** on the running copy once.
 
-Open **Settings → Updates** to see your installed version, release notes and download progress. Automatic updates check GitHub after launch and every six hours. The app verifies downloaded updates before installing them on quit. Use **Restart & update** to apply one sooner. On Mac, closing the window hides it. Press ⌘Q to quit.
+Open **Settings → Updates** to see your installed version, last check, release notes and download progress. Automatic updates check GitHub after launch, every six hours and when you reopen Updates after a check found no new version. In manual mode, the status reads **Not checked yet** until you choose **Check for updates**.
+
+The app verifies downloaded updates before installing them on quit. Use **Restart & update** to apply one sooner. On Mac, closing the window hides it. Press ⌘Q to quit.
 
 Only the ZIP and setup EXE are needed for first installation. The app uses the other release files for updates. GitHub’s automatically generated source archives contain this README.
 
-RuneScape assets belong to Jagex. Gear, encounter guides and drop data are adapted from [OSRS Wiki contributors](https://oldschool.runescape.wiki/) under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). The drop reference also uses [Collection Log Helper](https://github.com/cha-ndler/collection-log-helper) and [Collection Log Luck](https://github.com/peanubnutter/collection-log-luck). Credits and licenses are in Settings → Setup.
+RuneScape assets belong to Jagex. Planner includes the [green Achievement Diaries tab icon](https://oldschool.runescape.wiki/w/File:Achievement_Diaries_tab_icon.png) for offline use. Gear, encounter guides and drop data are adapted from [OSRS Wiki contributors](https://oldschool.runescape.wiki/) under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). The drop reference also uses [Collection Log Helper](https://github.com/cha-ndler/collection-log-helper) and [Collection Log Luck](https://github.com/peanubnutter/collection-log-luck). Credits and licenses are in Settings → Setup.

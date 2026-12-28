@@ -13,6 +13,16 @@ Click the **OSRS Max** title or cape in the upper left to return to **Gear track
 
 OSRS Max uses its own update signing key. The Mac app is ad hoc signed without Apple notarization. The Windows installer has no Authenticode certificate. Your operating system may warn or block installation. Download only from this repository.
 
+## Merch
+
+Open **Merch** (⌘7 or Ctrl+7) to compare a week, 30 days, 90 days, 180 days or a year. Hover over the refresh button or focus it to check when prices last updated.
+
+- **Bank impact** ranks stacks by GP gained or lost and shows each move as a percentage of the current priced bank. The app keeps one local observation per UTC day for the selected character, including while other tabs are open. It uses fresh quotes and a complete RuneLite save. Days away stay empty.
+- **Saved** compares the first available day in the range with current holdings. Price effects apply to units held at both ends. Added units use today's price and removed units use the previous price. Items missing a quote at one end appear in the total under **Quote gaps**. Moving items between the bank, inventory and equipment leaves quantities unchanged.
+- **Prices only** estimates what today’s quantities would have been worth at earlier prices. This is the default until the first day of the selected range has a saved bank. Coverage measures the fraction of current priced value with a comparison. Intermediate gaps carry the previous quote forward. Neither view measures trading profit.
+- **Market** compares sampled daily averages with the latest quote. The default includes items worth at least 1M GP at either endpoint, with median daily volume of at least 10, a buy in the last 48 hours and at most a 20% spread. Change the filters or search with **/** to find any current listing. **Crashes** are at least 15% below the sampled high. **Rebounds** have regained at least 5% from a low after dropping at least 15%. Sampling can miss moves between dates.
+- Open an item to inspect the daily chart and optional Flipping Utilities trades. Star an item to follow it in that character’s **Watchlist**. Historical market requests use trading days shared across characters. The app keeps about a year of bank observations on this device.
+
 ## Prayers & spells
 
 Open **Gear tracker → All categories → Prayers & spells**. The five prayers and six spells have their own progress counts and leave gear costs unchanged.

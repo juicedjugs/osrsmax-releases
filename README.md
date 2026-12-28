@@ -13,11 +13,13 @@ Click the **OSRS Max** title or cape in the upper left to return to **Gear track
 
 OSRS Max uses its own update signing key. The Mac app is ad hoc signed without Apple notarization. The Windows installer has no Authenticode certificate. Your operating system may warn or block installation. Download only from this repository.
 
-## Prayers
+## Prayers & spells
 
-Open **Gear tracker → All categories → Prayers**. Deadeye and Mystic Vigour count automatically when RuneProfile reports a scroll in your Collection Log. **Scroll logged** confirms the drop. Read the scroll in game to unlock the prayer. If a drop is missing, sync your in-game Collection Log with RuneProfile and choose **Refresh all**.
+Open **Gear tracker → All categories → Prayers & spells**. The five prayers and six spells have their own progress counts and leave gear costs unchanged.
 
-For Zeal, take the Horn of Bran to Camelot. Once Zeal replaces Piety, choose **Mark unlocked**. Click again to undo. This confirmation stays on this computer for the selected character. Buying or looting the Horn leaves it unchecked. Prayer progress is separate from gear ownership and cost.
+- Choose **Mark unlocked** for **Zeal**, **Rigour** or **Preserve** once you have used the Horn of Bran, dexterous prayer scroll or torn prayer scroll in game. Click again to undo. OSRS Max saves each choice separately for the selected character on this computer.
+- RuneProfile supplies the two Royal Titans scrolls, Yama’s Rite of vile transference for Double Death Charge, all four elemental fragments from The Fractured Archive and the Bones to Peaches spell from the Mage Training Arena. Each logged reward counts once. You still need to use consumable rewards in game. Bones to Peaches tablets never count.
+- If a reward is missing, sync your in-game Collection Log with RuneProfile, then choose **Refresh all**. Search by reward, prayer, spell or source. Shortcuts include **TFA**, **B2P** and **CoX**.
 
 ## Planner
 
@@ -89,7 +91,7 @@ OSRS Max saves icons on this computer and shares them across characters. After 3
 
 Open an item to see your latest GE purchase and sale from Flipping Utilities. If there’s no purchase, OSRS Max shows a recorded Collection Log drop when available. Material history stays with each ingredient. Use the star beside the item name to manage your wishlist.
 
-OSRS Max looks up your selected character’s public RuneProfile by display name when you open **Collection Log**, view the Royal Titans prayer cards, use a linked RuneProfile goal in **Planner** or view an item without a recorded GE purchase. These views share a cached copy for offline use. The log checks once a minute while its tab is visible. Use **Refresh all** to check a log you’ve accessed. Search by page or item and filter by **Obtained** or **Missing** to see recorded drops independently of your current gear.
+OSRS Max looks up your selected character’s public RuneProfile by display name when you open **Collection Log**, view prayer or spell rewards tracked through the log, use a linked RuneProfile goal in **Planner** or view an item without a recorded GE purchase. These views share a cached copy for offline use. The log checks once a minute while its tab is visible. Use **Refresh all** to check a log you’ve accessed. Search by page or item and filter by **Obtained** or **Missing** to see recorded drops independently of your current gear.
 
 **Luck %** uses [Collection Log Luck](https://github.com/peanubnutter/collection-log-luck) rates, RuneProfile quantities and public Hiscores to estimate the chance of receiving that many drops or fewer. The plugin is optional. OSRS Max uses its saved settings or defaults, and leaves out percentages when required counts or drop rules are missing. Use **Find** to search or filter your log.
 
@@ -104,5 +106,7 @@ The app verifies downloaded updates before installing them on quit. Use **Restar
 Only the ZIP and setup EXE are needed for first installation. The app uses the other release files for updates. GitHub’s automatically generated source archives contain this README.
 
 The [Prayer](https://oldschool.runescape.wiki/w/File:Prayer_icon.png), [Deadeye](https://oldschool.runescape.wiki/w/File:Deadeye.png), [Mystic Vigour](https://oldschool.runescape.wiki/w/File:Mystic_Vigour.png) and [Zeal](https://oldschool.runescape.wiki/w/File:Zeal.png) icons are bundled from the [OSRS Wiki](https://oldschool.runescape.wiki/) under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+The new prayer and spell icons come from OSRS Wiki contributors under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). The bundled files are [Rigour](https://oldschool.runescape.wiki/w/File:Rigour.png), [Preserve](https://oldschool.runescape.wiki/w/File:Preserve.png), [Rite of vile transference](https://oldschool.runescape.wiki/w/File:Rite_of_vile_transference.png), [Fragment of whispering wind](https://oldschool.runescape.wiki/w/File:Fragment_of_whispering_wind.png), [Fragment of deep water](https://oldschool.runescape.wiki/w/File:Fragment_of_deep_water.png), [Fragment of living earth](https://oldschool.runescape.wiki/w/File:Fragment_of_living_earth.png), [Fragment of burning fire](https://oldschool.runescape.wiki/w/File:Fragment_of_burning_fire.png), and [Bones to Peaches](https://oldschool.runescape.wiki/w/File:Bones_to_Peaches.png).
 
 RuneScape assets belong to Jagex. Planner includes the [green Achievement Diaries tab icon](https://oldschool.runescape.wiki/w/File:Achievement_Diaries_tab_icon.png) for offline use. Gear, encounter guides and drop data are adapted from [OSRS Wiki contributors](https://oldschool.runescape.wiki/) under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). The drop reference also uses [Collection Log Helper](https://github.com/cha-ndler/collection-log-helper) and [Collection Log Luck](https://github.com/peanubnutter/collection-log-luck). Credits and licenses are in Settings → Setup.
